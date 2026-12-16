@@ -36,8 +36,8 @@ MedSearch/
 **⚙️ Installation**  
 **1. Clone the repository**  
 ```  
-git clone https://github.com/AlbertZaqaryan/MedSearch.git  
- cd MedSearch  
+git clone https://github.com/DavitHarutyunyan147/MedicalSearch.git  
+ cd MedicalSearch  
    
 ```  
 **2. Create a virtual environment**  
@@ -121,6 +121,6 @@ git push origin feature/new-feature
 1. Open a Pull Request  
 **📄 License**  
 This project is licensed under the MIT License.  
-**👨‍💻 Author**  
+**👨‍💻 Maintainer**  
 **Davit Harutyunyan**  
-GitHub: Davit Harutyunyan Github  
+GitHub: [DavitHarutyunyan147](https://github.com/DavitHarutyunyan147)  
