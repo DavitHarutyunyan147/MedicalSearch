@@ -124,3 +124,5 @@ This project is licensed under the MIT License.
 **👨‍💻 Maintainer**  
 **Davit Harutyunyan**  
 GitHub: [DavitHarutyunyan147](https://github.com/DavitHarutyunyan147)  
+
+Original project reference: [AlbertZaqaryan/MedSearch](https://github.com/AlbertZaqaryan/MedSearch).
