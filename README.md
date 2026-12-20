@@ -1,13 +1,16 @@
-**🏥 MedSearch**  
+# MedSearch
+
 MedSearch is a Python-based web scraping project that automates the collection of medical information from online sources using Selenium. The project is designed to search, extract, and organize healthcare-related data efficiently, enabling further analysis, research, or integration into other applications.  
-**🚀 Features**  
+## Features
+
 - Automated web scraping using Selenium WebDriver  
 - Dynamic website interaction and data extraction  
 - Search-based information retrieval  
 - Structured data collection and storage  
 - Easily extendable for additional medical sources  
 - Configurable scraping parameters  
-**🛠️ Technologies Used**  
+## Technologies Used
+
 - Python 3.x  
 - Selenium  
 - ChromeDriver / WebDriver  
@@ -15,7 +18,8 @@ MedSearch is a Python-based web scraping project that automates the collection o
 - BeautifulSoup (if used)  
 - Pandas (if used)  
 - JSON / CSV for data storage  
-**📂 Project Structure**  
+## Project Structure
+
 ```  
 MedSearch/  
  │  
@@ -32,35 +36,40 @@ MedSearch/
  └── .gitignore  
    
 ```  
-*Note: The actual structure may vary depending on your implementation.*  
-**⚙️ Installation**  
-**1. Clone the repository**  
+*Note: The actual structure may vary depending on the implementation.*
+
+## Installation
+
+### 1. Clone the repository
 ```  
 git clone https://github.com/DavitHarutyunyan147/MedicalSearch.git  
  cd MedicalSearch  
    
 ```  
-**2. Create a virtual environment**  
-***Linux / macOS***  
+### 2. Create a virtual environment
+**Linux / macOS**
+
 ```  
 python3 -m venv venv  
  source venv/bin/activate  
    
 ```  
-***Windows***  
+**Windows**
+
 ```  
 python -m venv venv  
  venv\Scripts\activate  
    
 ```  
-**3. Install dependencies**  
+### 3. Install dependencies
 ```  
 pip install -r requirements.txt  
    
 ```  
-**4. Install ChromeDriver**  
+### 4. Install ChromeDriver
 Download the ChromeDriver version matching your Chrome browser and place it in the appropriate directory.  
-**▶️ Usage**  
+## Usage
+
 Run the main script:  
 ```  
 python main.py  
@@ -76,7 +85,8 @@ The scraper will:
 2. Perform search operations.  
 3. Extract relevant information.  
 4. Save the collected data locally.  
-**📊 Example Output**  
+## Example Output
+
 ```  
 {  
    "title": "Hypertension",  
@@ -85,14 +95,16 @@ The scraper will:
  }  
    
 ```  
-**🔧 Configuration**  
+## Configuration
+
 You can customize:  
 - Search keywords  
 - Target websites  
 - Output format (JSON, CSV, Database)  
 - Scraping intervals  
 - Browser settings (headless mode)  
-**📈 Possible Improvements**  
+## Possible Improvements
+
 - Multi-threaded scraping  
 - Proxy support  
 - CAPTCHA handling  
@@ -100,27 +112,31 @@ You can customize:
 - REST API integration  
 - Docker containerization  
 - Scheduled scraping jobs  
-**🤝 Contributing**  
+## Contributing
+
 Contributions, issues, and feature requests are welcome.  
-1. Fork the repository  
-2. Create a feature branch  
+1. Fork the repository.
+2. Create a feature branch:
 ```  
 git checkout -b feature/new-feature  
    
 ```  
-1. Commit your changes  
+3. Commit your changes:
 ```  
 git commit -m "Add new feature"  
    
 ```  
-1. Push to the branch  
+4. Push the branch:
 ```  
 git push origin feature/new-feature  
    
 ```  
-1. Open a Pull Request  
-**📄 License**  
+5. Open a pull request.
+
+## License
+
 This project is licensed under the MIT License.  
-**👨‍💻 Maintainer**  
+## Maintainer
+
 **Davit Harutyunyan**  
 GitHub: [DavitHarutyunyan147](https://github.com/DavitHarutyunyan147)  
